@@ -1,0 +1,5 @@
+1|Kalkulus|Limit|2026-11-20|Selesai
+2|Dasar Jaringan|Routing Switch|2026-11-21|Selesai
+4|Pemrograman Dasar|Coding Live|2026-11-25|Belum
+5|Dasar Jaringan|Crimping Cable RJ|2027-1-5|Selesai
+6|Statistika Komputasi|Mencari Data Tengah|2026-11-25|Selesai
